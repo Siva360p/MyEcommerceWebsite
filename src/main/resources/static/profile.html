@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MyEcommerce - Your Online Store</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="header-container">
+        <div class="logo">
+          <h1>MyEcommerce</h1>
+        </div>
+        <nav class="nav">
+          <ul class="nav-links">
+            <li><a href="index.html" class="nav-link">Browse Products</a></li>
+            <li><a href="#wishlist" class="nav-link">My Wishlist</a></li>
+            <li><a href="#cart" class="nav-link">My Cart</a></li>
+            <li><a href="#addresses" class="nav-link">My Addresses</a></li>
+          </ul>
+        </nav>
+        <div class="auth-buttons">
+          <label id="profileName"></label>
+          <button class="btn" id="addProduct">Add Product</button>
+          <button class="btn" id="logoutBtn">Logout</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Wishlist Section -->
+    <section class="wishlist-section" id="wishlist">
+      <div class="container">
+        <h2 class="section-title">My Wishlist Products</h2>
+        <button class="btn" id="getWishlistBtn">Get Wishlist Products</button>
+        <div class="products-grid" id="wishlistGrid">
+          <!-- Products will be loaded here by JavaScript -->
+        </div>
+        <div class="loading">Your Wishlist Products will appear here...</div>
+        <div class="error"></div>
+      </div>
+    </section>
+
+    <!-- Cart Section -->
+    <section class="cart-section" id="cart">
+      <div class="container">
+        <h2 class="section-title">My Cart Products</h2>
+        <button class="btn" id="getCartBtn">Get Cart Products</button>
+        <div class="products-grid" id="cartGrid">
+          <!-- Products will be loaded here by JavaScript -->
+        </div>
+        <div class="loading">Your Cart Products will appear here...</div>
+        <div class="error"></div>
+      </div>
+    </section>
+
+    <!-- Addresses Section -->
+    <section class="addresses-section" id="addresses">
+      <div class="container">
+        <h2 class="section-title">My Addresses</h2>
+        <button class="btn" id="getAddressesBtn">Get Addresses</button>
+        <button class="btn" id="addAddressBtn">Add New Address</button>
+        <div class="products-grid" id="addressesGrid">
+          <!-- Products will be loaded here by JavaScript -->
+        </div>
+        <div class="loading">Your Addresses will appear here...</div>
+        <div class="error"></div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2026 MyEcommerce. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Modals -->
+    <div class="modal" id="addressModal">
+      <div class="modal-content">
+        <span class="close" id="addressClose">&times;</span>
+        <h2>Add New Address</h2>
+        <form id="addressForm">
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Your Name"
+            required
+          />
+          <input
+            type="text"
+            id="street"
+            name="street"
+            placeholder="Street Address"
+            required
+          />
+          <input
+            type="text"
+            id="city"
+            name="city"
+            placeholder="City"
+            required
+          />
+          <input
+            type="text"
+            id="state"
+            name="state"
+            placeholder="State"
+            required
+          />
+          <input
+            type="text"
+            id="pincode"
+            name="pincode"
+            placeholder="Pincode"
+            required
+          />
+          <input
+            type="text"
+            id="phone"
+            name="phone"
+            placeholder="Phone Number"
+            required
+          />
+          <button type="submit" class="btn btn-primary">Add Address</button>
+        </form>
+      </div>
+    </div>
+
+        <div class="modal" id="productModal">
+          <div class="modal-content">
+            <span class="close" id="productClose">&times;</span>
+            <h2>Add New Product</h2>
+            <form id="productForm">
+              <input type="text" id="productName" name="productName" placeholder="Product Name" required />
+              <input type="text" id="description" name="description" placeholder="Product Description" required />
+              <input type="text" id="category" name="category" placeholder="Category" required />
+              <input type="text" id="price" name="price" placeholder="Price" required />
+              <input type="text" id="stockQuantity" name="stockQuantity" placeholder="Stock Quantity" required />
+              <input type="text" id="imageUrl" name="imageUrl" placeholder="Image URL"/>
+              <button type="submit" class="btn btn-primary">Add Product</button>
+            </form>
+          </div>
+        </div>
+
+    <script src="profile.js"></script>
+  </body>
+</html>
