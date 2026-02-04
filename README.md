@@ -1,14 +1,26 @@
-# MyEcommerce API
+# Real-Time E-Commerce Web Application
 
-Simple Spring Boot REST API scaffold with:
+Full-stack e-commerce application built using Spring Boot REST APIs and React frontend.
 
 - Java 17
 - Maven
+- Spring Boot
 - Spring Web
 - Spring Data JPA
-- Spring Security (basic)
+- Spring Security + JWT
 - MySQL
 - Lombok
+- HTML/CSS/JS
+
+## Features
+
+- User registration & login
+- JWT authentication
+- Product catalog
+- Shopping cart
+- Wishlist
+- Order flow
+- REST API architecture
 
 Quick start:
 
@@ -20,8 +32,6 @@ mvn clean package
 mvn spring-boot:run
 ```
 
-Register a user (example):
+## Author
 
-```bash
-curl -X POST http://localhost:8080/api/auth/register -H "Content-Type: application/json" -d '{"username":"alice","password":"pass"}'
-```
+Siva Prasad
